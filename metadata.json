@@ -1,0 +1,6 @@
+{
+  "name": "3D DC Motor Visualizer",
+  "description": "Interactive 3D DC Motor visualizer with exploded view, cutaway yoke, magnetic flux, Lorentz force, torque, and Back EMF physics overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
